@@ -1,1 +1,2 @@
 # Competitive-Programming
+Competitive Programming is a curated collection of problems and solutions from platforms like Codeforces, along with topic-wise implementations covering Dynamic Programming, Greedy Algorithms, Graph Theory, Backtracking, and other core data structures and algorithms. This repository reflects my structured practice, problem-solving approach, and continuous effort to improve speed, accuracy, and analytical thinking for coding contests and technical interviews.
